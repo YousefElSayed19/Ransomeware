@@ -6,7 +6,6 @@ import os.path
 
 
 
-
 key = b'\xa6\xb3\x9b,=C\x9cs\x1c\x11P\xc8\x11\x8c\x0fS'
 counter  = Counter.new(128) # bits 
 c = AES.new(key,AES.MODE_CTR,counter=counter)
